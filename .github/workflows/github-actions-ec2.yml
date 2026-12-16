@@ -21,7 +21,7 @@ jobs:
           REMOTE_HOST: ${{ secrets.HOST_DNS }}
           REMOTE_USER: ${{ secrets.USERNAME }}
           TARGET: ${{ secrets.TARGET_DIR }}
-          SOURCE: "./ResumeWebsite/"
+          SOURCE: "./"
 
       - name: Execute Commands on EC2
         uses: appleboy/ssh-action@v1.0.3
